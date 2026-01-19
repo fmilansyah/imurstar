@@ -1,0 +1,7 @@
+{
+  "name": "I'm Ur Star",
+  "description": "An interactive 3D galaxy experience controlled by hand gestures. Form messages with stars using Peace and OK signs.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
